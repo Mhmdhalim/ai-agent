@@ -1,0 +1,40 @@
+[tool.ruff]
+target-version = "py312"
+line-length = 88
+
+exclude = [
+    ".venv",
+    "htmlcov",
+    "__pycache__",
+    "calculator"
+]
+
+[tool.ruff.lint]
+select = [
+    "E",
+    "F",
+    "I",
+    "B",
+    "UP"
+]
+
+ignore = ["E501"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.coverage.run]
+branch = true
+
+omit = [
+    "tests/*",
+    "calculator/*",
+    ".venv/*"
+]
+
+[tool.coverage.report]
+show_missing = true

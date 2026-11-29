@@ -1,0 +1,13 @@
+from pathlib import Path
+
+MAX_CHARS = 10000
+WORKING_DIRECTORY = Path(__file__).resolve().parent / "calculator"
+MAX_ITERATIONS = 20
+MAX_TOOL_CALLS = 30
+ALLOW_FILE_WRITING = False
+ALLOW_PYTHON_EXECUTION = False
+SANDBOX_IMAGE = "ai-agent-sandbox:1.0"
+SANDBOX_TIMEOUT = 30
+SANDBOX_MEMORY = "128m"
+SANDBOX_CPUS = "0.5"
+SANDBOX_PIDS_LIMIT = 32
